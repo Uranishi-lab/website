@@ -1,0 +1,10 @@
+---
+title:  "D2 Student Kitamura Hosted an Interactive Event at ICCE 2026"
+date:   2026-11-30 11:59:00 +0900
+categories: lab presentation
+---
+D2 student Kitamura hosted the interactive event “What Comes after Easy Data Analysis? Experiencing Iterative Data Inquiry with Generative AI” at the 34th International Conference on Computers in Education (ICCE 2026).
+
+<div class="image-grid">
+  <img src="{{ '/assets/images/posts/20261130_icce2026-kitamura.jpg' | relative_url }}" alt="ICCE 2026">
+</div>
